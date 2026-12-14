@@ -1,0 +1,16 @@
+order,rule,candidate,firing_strength,weight
+1,Observation entry point,O,"max{L(A),H(C),.70M(C)}",1.40
+2,Observation / skipping,O,H(K),.70
+3,Detail operations,D,"max{H(Z),.75M(Z)}",1.55
+4,Intermediate age,D,M(A),.45
+5,Interval or revisit,T,"max{H(D),H(R),.75M(R)}",1.60
+6,Depth context,T,.65H(P)+.35M(P),.85
+7,Documentary marks,S,H(E),1.75
+8,Evidence and artwork relations,S,"min{max[M(E),H(E)],max[M(G),H(G)]}",1.25
+9,Source or style chain,S,indicator[F],1.10
+10,Cross-artwork cues and relations,C,"min{max[M(X),H(X)],max[M(G),H(G)]}",2.80
+11,Artist or period,C,indicator[B and X>=.50],1.50
+12,Source chain in comparison,C,indicator[F and X>=.50 and G>=.45],1.00
+13,Skip penalty for style,S,H(K),-.60
+14,Skip penalty for comparison,C,H(K),-.60
+15,Age-based default,Default class,1 when all class scores are 0,.20

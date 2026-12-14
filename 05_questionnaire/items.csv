@@ -1,0 +1,14 @@
+item,standard_wording,child_wording
+P01,The system's explanations and questions related to what I had just looked at in the painting.,The explanation was about the part I had just looked at.
+P02,The explanation I just received was at the right level of difficulty for me.,The explanation was neither too hard nor too easy for me.
+P03,The explanation I just received gave me the right amount of information.,"There was not too much to take in, and not too little."
+P04,"The explanation I just received followed a clear sequence, and its parts fitted together.","The explanation took things in order, so I could follow it step by step as I looked at the painting."
+P05,I know where I should look next or which task I should complete.,I know where to look and what to do next.
+P06,The explanation helped me look back at the painting for evidence to support my judgment.,It reminded me to look in the painting for clues to back up my ideas.
+P07,I can understand why the system gave me these explanations or asked these questions.,I know why it explained things that way and asked questions that way.
+P08,"Overall, this guidance path suited the way I had just explored this historical painting and what I needed from the experience.","Overall, this way of explaining things worked very well for the way I had just looked at the painting."
+P09,I found it effortful to complete this viewing task.,"Just now, looking at the painting and doing the task felt like hard work."
+P10,I had too much information to process at once.,I felt there was too much to look at all at once.
+P11,"Overall, I was satisfied with this guided viewing experience.","Overall, I liked using this guide to look at the painting."
+P12,I would be willing to explore another historical painting in this way.,I would like to look at the next painting this way too.
+M03,"Overall, how much did the explanation the system just gave about the selected detail help you keep looking at and making sense of this painting?","Overall, did the explanation you just got help you keep looking at the painting and discover things in it?"

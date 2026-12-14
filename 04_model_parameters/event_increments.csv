@@ -1,0 +1,24 @@
+event,condition,S1,S2,S3,S4
+Start selection,Base increment,.04,0,0,0
+Start selection,0<interval<1.2 s,.16,.06,0,0
+Start selection,1.2<=interval<4.5 s,0,.10,.05,0
+Start selection,Interval of at least 4.5 s,0,0,.10,.04
+Start selection,Selection mode other than point selection,0,.08,.06,0
+Start selection,Selection box occupies more than 0 and at most 8% of the image area,0,.05,.07,0
+Complete analysis,Ordinary region,.04,.08,0,0
+Complete analysis,Evidence-related region,0,0,.12,.16
+Complete analysis,This region identifier has occurred at least twice,0,.06,.08,0
+Complete analysis,At least three distinct region identifiers have been logged in the session,0,.07,.05,0
+Switch view,Enter detail mode,0,.08,.06,0
+Switch view,Other mode,.03,0,0,0
+Zoom,Base increment,0,.06,0,0
+Zoom,Magnification of at least 140%,0,0,.10,0
+Zoom,Magnification of at least 220%,0,0,0,.04
+Click a highlight,Base increment,0,.08,.05,0
+Select or switch paintings,Base increment,0,.04,0,0
+Select or switch paintings,At least two works in the session,0,0,.08,0
+Select or switch paintings,At least two works and r>=.45,0,0,u,v
+Select or switch paintings,At least two works and 0<r<.45,0,0,z,0
+Answer a question,Correct answer,0,.08,.10,0
+Answer a question,Correct answer to an evidence question,0,0,0,.12
+Answer a question,Incorrect answer,.05,.05,0,0

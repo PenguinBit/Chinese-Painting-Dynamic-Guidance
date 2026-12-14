@@ -1,0 +1,11 @@
+symbol,cue,transformation
+A,Age input,".15, .40, .65, or .90 for the four age groups in ascending order."
+C,Selection intensity,"The larger of the click and selection counts, divided by 3. If both are nonpositive and n_t>0, use min(n_t,3) as the numerator."
+D,Interval between logged events,The larger of the mean interval in seconds divided by 22 and the number of long intervals divided by 2.
+Z,Detail operations,The sum of the zoom and detail-mode counts divided by 2. Set a minimum value of .75 when the detail-observation readiness condition is met.
+R,Revisits,Revisit count divided by 2.
+K,Skips,Skip count divided by 2.
+E,Evidence-related interactions,"Use the largest of three values: the documentary-mark event count divided by 2, the evidence event count divided by 3, and the larger of the evidence-type and evidence-region counts divided by 2."
+G,Relations between artworks,"Use the available relation strength, with a minimum of .65 when the relation-readiness flag is set."
+X,Cross-artwork cues,"Use 1 for an artwork switch, a pair of related works, or a recurring relation node. Otherwise use .50 for at least two works viewed, and 0 for fewer works."
+P,Depth context,"Map S1–S4 to .15, .40, .68, and .92 and multiply by the input strength indicator (use 1 if the indicator is 0). Set P=0 for missing depth."

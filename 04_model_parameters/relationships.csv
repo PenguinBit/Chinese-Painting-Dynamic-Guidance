@@ -1,0 +1,7 @@
+relation,criterion,increment
+Shared artist or attributed artist,The two works share an artist identifier or artist name,.42
+Shared subject or keyword,Keyword sets overlap,.36
+Shared dynasty,The two works share a dynasty identifier or dynasty name,.18
+Similar visual classes,J>=.50 or .34<= J<.50,".14 and .08, respectively"
+Similar evidence types,J>0,.12
+Similar title or description terms,J>=.12 or .06<= J<.12,".08 and .04, respectively"

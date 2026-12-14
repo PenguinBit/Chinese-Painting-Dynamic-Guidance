@@ -1,0 +1,6 @@
+variant,candidate_matches_of_2000,depth_within_one_of_2000,permitted_of_500_block,permitted_of_600_pass,selected_s4_of_600_pass
+full,1783,1983,0,600,600
+without_behavior,425,1173,0,0,0
+without_kg,1333,1683,0,600,300
+without_diagnostic,1767,1967,0,600,600
+without_stage4_gate,1483,1783,500,600,600

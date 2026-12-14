@@ -1,0 +1,7 @@
+criterion,session_check,plan_check
+Evidence diversity,At least two evidence types or at least two evidence regions,Same as the session-level check
+Artwork relationships,"At least two works and at least one qualifying relationship (maximum score >= .45, shared artist, or shared keyword)",Relationship-ready flag set or strength >= .45
+Detail observation,"At least two zooms, at least one entry into detail mode, or at least two non-point selections","Detail-ready flag set, at least two zooms, or at least one entry into detail mode"
+Evidence questions,A correct answer and an evidence-question flag,Evidence-question-ready flag or both a correct answer and an evidence event
+Evidence event count,At least three evidence events,At least three evidence events or at least two documentary-mark events
+Source or style chain,No separate criterion,Source or style chain present
